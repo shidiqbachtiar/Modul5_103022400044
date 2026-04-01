@@ -1,0 +1,15 @@
+D:\Modul5_103022400044\Modul5_103022400044\obj\Debug\net10.0\Modul5_103022400044.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modul5_103022400044\Modul5_103022400044\obj\Debug\net10.0\Modul5_103022400044.AssemblyInfoInputs.cache
+D:\Modul5_103022400044\Modul5_103022400044\obj\Debug\net10.0\Modul5_103022400044.AssemblyInfo.cs
+D:\Modul5_103022400044\Modul5_103022400044\obj\Debug\net10.0\Modul5_103022400044.csproj.CoreCompileInputs.cache
+D:\Modul5_103022400044\Modul5_103022400044\obj\Debug\net10.0\Modul5_103022400044.sourcelink.json
+D:\Modul5_103022400044\Modul5_103022400044\bin\Debug\net10.0\Modul5_103022400044.exe
+D:\Modul5_103022400044\Modul5_103022400044\bin\Debug\net10.0\Modul5_103022400044.deps.json
+D:\Modul5_103022400044\Modul5_103022400044\bin\Debug\net10.0\Modul5_103022400044.runtimeconfig.json
+D:\Modul5_103022400044\Modul5_103022400044\bin\Debug\net10.0\Modul5_103022400044.dll
+D:\Modul5_103022400044\Modul5_103022400044\bin\Debug\net10.0\Modul5_103022400044.pdb
+D:\Modul5_103022400044\Modul5_103022400044\obj\Debug\net10.0\Modul5_103022400044.dll
+D:\Modul5_103022400044\Modul5_103022400044\obj\Debug\net10.0\refint\Modul5_103022400044.dll
+D:\Modul5_103022400044\Modul5_103022400044\obj\Debug\net10.0\Modul5_103022400044.pdb
+D:\Modul5_103022400044\Modul5_103022400044\obj\Debug\net10.0\Modul5_103022400044.genruntimeconfig.cache
+D:\Modul5_103022400044\Modul5_103022400044\obj\Debug\net10.0\ref\Modul5_103022400044.dll
